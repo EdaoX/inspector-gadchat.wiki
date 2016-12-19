@@ -26,7 +26,11 @@ Changes user's font color to <color>. Any valid css color is allowed.
 <message> is broadcast to all users as text to speech
   
 
+---
 
+**/s \<message\>'**
+
+Alias to /speak
 
 
 
