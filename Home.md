@@ -23,7 +23,7 @@ Changes user's font color to <color>. Any valid css color is allowed.
 
 **/speak '\<message\>'**
 
-<message> is broadcast to all users as text to speech
+\<message\> is broadcast to all users as text to speech
   
 
 ---
